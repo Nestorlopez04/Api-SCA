@@ -1,0 +1,61 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+debug/
+
+# =========================
+# Visual Studio / .NET
+# =========================
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+
+# =========================
+# Configuración sensible
+# =========================
+appsettings.json
+appsettings.*.json
+!appsettings.example.json
+
+App.config
+app.config
+*.config
+
+# Si quieres subir un ejemplo sin contraseñas, este sí se permite
+!App.example.config
+!app.example.config
+
+# =========================
+# Secretos / certificados
+# =========================
+.env
+.env.*
+*.pfx
+*.pem
+*.key
+*.crt
+*.cer
+
+# =========================
+# Temporales / backups
+# =========================
+*.tmp
+*.bak
+*.backup
+*.old
+
+# =========================
+# Comprimidos generados
+# =========================
+*.zip
+*.rar
+*.7z
